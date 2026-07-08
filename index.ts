@@ -91,7 +91,7 @@ let globalServerErrorText = "";
 
 function getUserAgent(): string {
   const contactStr = globalContactEmail ? `; ${globalContactEmail}` : "";
-  return `wmdl/1.0 (https://github.com/lukestephenson/wmdl${contactStr}) Bun/${Bun.version}`;
+  return `wmdl/1.0 (https://github.com/luke-st/wmdl${contactStr}) Bun/${Bun.version}`;
 }
 
 export function sanitizeName(name: string): string {
